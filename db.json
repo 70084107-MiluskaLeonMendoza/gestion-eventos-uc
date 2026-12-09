@@ -1,0 +1,29 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "titulo": "Congreso de Ingeniería Web y Cloud",
+      "tipo": "Conferencia",
+      "fecha": "2026-12-15",
+      "lugar": "Auditorio Principal UC",
+      "capacidad": 100
+    },
+    {
+      "id": "2",
+      "titulo": "Taller Práctico de React y Axios",
+      "tipo": "Taller",
+      "fecha": "2026-12-18",
+      "lugar": "Laboratorio 402",
+      "capacidad": 30
+    }
+  ],
+  "participants": [
+    {
+      "id": "101",
+      "nombre": "Ana Torres",
+      "correo": "atorres@continental.edu.pe",
+      "rol": "Estudiante",
+      "eventId": "1"
+    }
+  ]
+}
